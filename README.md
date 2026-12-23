@@ -1,16 +1,37 @@
 # Hi, I'm Sarvin
 
-Full-stack developer in Ankara. TypeScript, Python, Next.js, Node, integrations
-(WhatsApp, Telegram, payments), automation. Open to remote work.
+Full-stack developer in Ankara. I build and ship TypeScript and Python products:
+Next.js and Node backends, messaging integrations (WhatsApp, Telegram), payments and
+automation. Open to remote work.
 
-## Public projects
+## Featured: [shipguard](https://github.com/sarvin-tech/shipguard)
+
+A pre-launch security scanner for Supabase, Firebase and Next.js apps. It finds leaked
+service-role keys, tables without row level security, Firebase rules left open and
+webhooks that never check the signature, with the file, the line and the fix.
+
+- **Measured, not claimed:** on 20 public starter projects it reported 45 real problems
+  with 0 false positives, every finding read by hand, including 5 repositories scanned
+  only once with the rules frozen ([evaluation](https://github.com/sarvin-tech/shipguard/blob/main/docs/evaluation.md)).
+- **Different from secret scanners:** gitleaks, TruffleHog and Semgrep, run on the same
+  20 projects, found none of those 45, because they have no rules for them
+  ([comparison](https://github.com/sarvin-tech/shipguard/blob/main/docs/comparison.md)).
+- **Fast and local:** about 1.1 s for a 30,871-file monorepo, no network calls, MIT.
+- **[shipguard Pro](https://sarvinbh.gumroad.com/l/shipguard-pro)** adds one
+  self-updating PR comment, changed-files-only scans, baselines, an HTML report and 11
+  more checks.
+
+```bash
+npx github:sarvin-tech/shipguard .
+```
+
+## Other projects
 
 | Project | What it is |
 | --- | --- |
-| [shipguard](https://github.com/sarvin-tech/shipguard) | Pre-launch security scanner for Supabase / Firebase / Next.js apps: leaked keys, missing row-level security, open rules, unsigned webhooks. Terminal, JSON and SARIF output. |
-| [nextjs-business-site](https://github.com/sarvin-tech/nextjs-business-site) | Bilingual (EN/TR) small-business site on the Next.js App Router with a Zod-validated booking form, SEO metadata, sitemap and accessibility basics. |
-| [telegram-ops-bot](https://github.com/sarvin-tech/telegram-ops-bot) | Telegram bot that takes customer requests for a small business: guided intake, admin commands, SQLite, reminders, rate limiting, EN/TR. |
-| [trading-bot-engine](https://github.com/sarvin-tech/trading-bot-engine) | Python backtesting and paper-trading engine with fees, slippage, risk limits and standard metrics. Educational, paper trading only. |
+| [nextjs-business-site](https://github.com/sarvin-tech/nextjs-business-site) | Bilingual (EN/TR) small-business site on the Next.js App Router with one Zod schema validating the booking form in the browser and on the server. 31 tests. |
+| [telegram-ops-bot](https://github.com/sarvin-tech/telegram-ops-bot) | Telegram bot that takes customer requests for a small business: guided intake, admin commands, reminders, rate limiting, SQLite, EN/TR. 32 tests. |
+| [trading-bot-engine](https://github.com/sarvin-tech/trading-bot-engine) | Python backtesting and paper-trading engine with fees, slippage, risk limits and standard metrics. Educational; it never places real orders. 37 tests. |
 
 ## Product
 
