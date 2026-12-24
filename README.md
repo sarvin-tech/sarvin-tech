@@ -33,6 +33,12 @@ npx github:sarvin-tech/shipguard .
 | [telegram-ops-bot](https://github.com/sarvin-tech/telegram-ops-bot) | Telegram bot that takes customer requests for a small business: guided intake, admin commands, reminders, rate limiting, SQLite, EN/TR. 32 tests. |
 | [trading-bot-engine](https://github.com/sarvin-tech/trading-bot-engine) | Python backtesting and paper-trading engine with fees, slippage, risk limits and standard metrics. Educational; it never places real orders. 37 tests. |
 
+## Code kits
+
+| Kit | What it is |
+| --- | --- |
+| [Fawtara Forge](https://sarvinbh.gumroad.com/l/fawtara-forge) | Oman e-invoicing (Peppol PINT OM) for Node.js and TypeScript: JSON in, UBL 2.1 XML out, checked with the official PINT OM rules and the UBL 2.1 XSD, no Java. 10 worked examples, 98 tests. Paid licence. |
+
 ## Product
 
 [ClinicOS](https://tryclinicos.com): operations and WhatsApp messaging for dental clinics.
