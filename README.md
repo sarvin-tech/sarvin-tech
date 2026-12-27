@@ -4,6 +4,8 @@ Full-stack developer in Ankara. I build and ship TypeScript and Python products:
 Next.js and Node backends, messaging integrations (WhatsApp, Telegram), payments and
 automation. Open to remote work.
 
+Website: [sarvinbehyad.com](https://sarvinbehyad.com) · Company: [ASAMENTIS](https://asamentis.com)
+
 ## Featured: [shipguard](https://github.com/sarvin-tech/shipguard)
 
 A pre-launch security scanner for Supabase, Firebase and Next.js apps. It finds leaked
@@ -45,4 +47,4 @@ npx github:sarvin-tech/shipguard .
 
 ## Contact
 
-sarviin.behyad@gmail.com
+sarviin.behyad@gmail.com · [sarvinbehyad.com](https://sarvinbehyad.com)
